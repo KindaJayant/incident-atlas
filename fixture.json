@@ -1,0 +1,19 @@
+{
+  "events": [
+    ["09:51", "payments", "ok", "charge accepted"],
+    ["09:52", "checkout", "ok", "order persisted"],
+    ["09:54", "catalog", "db", "slow lookup"],
+    ["09:56", "checkout", "ok", "order persisted"],
+    ["09:58", "checkout", "deploy", "v4.18 · changed pool size"],
+    ["09:59", "catalog", "deploy", "v9.1 · labels"],
+    ["10:00", "checkout", "db", "connection pool exhausted"],
+    ["10:01", "checkout", "error", "timeout · trace 411"],
+    ["10:02", "payments", "ok", "charge accepted"],
+    ["10:03", "checkout", "error", "timeout · trace 412"],
+    ["10:04", "checkout", "ok", "order persisted"],
+    ["10:05", "checkout", "rollback", "v4.17"],
+    ["10:06", "checkout", "ok", "order persisted"],
+    ["10:08", "checkout", "ok", "order persisted"]
+  ],
+  "service": "checkout"
+}

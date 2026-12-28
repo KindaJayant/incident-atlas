@@ -1,0 +1,9 @@
+{
+  "name": "incident-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests.mjs",
+    "start": "node server.mjs"
+  }
+}
